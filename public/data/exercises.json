@@ -1,0 +1,654 @@
+{
+ "source": "IRONCORE local exercise library (static JSON fetched with Axios)",
+ "count": 36,
+ "exercises": [
+  {
+   "id": 1,
+   "slug": "barbell-back-squat",
+   "name": "Barbell Back Squat",
+   "muscle": "Legs",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "5–8",
+   "rest": "120s",
+   "instructions": [
+    "Set the bar on your upper back and brace your core.",
+    "Sit down and back between your hips, knees tracking over toes.",
+    "Descend until hips are at or below knee height.",
+    "Drive through the whole foot to stand tall."
+   ],
+   "tip": "Keep your chest proud and the bar over mid-foot."
+  },
+  {
+   "id": 2,
+   "slug": "goblet-squat",
+   "name": "Goblet Squat",
+   "muscle": "Legs",
+   "equipment": "Kettlebell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": "75s",
+   "instructions": [
+    "Hold a kettlebell at chest height, elbows down.",
+    "Squat between your heels keeping torso upright.",
+    "Pause briefly at the bottom.",
+    "Stand up by pushing the floor away."
+   ],
+   "tip": "Great for learning squat depth safely."
+  },
+  {
+   "id": 3,
+   "slug": "romanian-deadlift",
+   "name": "Romanian Deadlift",
+   "muscle": "Legs",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "8–10",
+   "rest": "90s",
+   "instructions": [
+    "Hold the bar at hip height with a shoulder-width grip.",
+    "Push hips back with soft knees, bar close to legs.",
+    "Lower until you feel a strong hamstring stretch.",
+    "Squeeze glutes to return to standing."
+   ],
+   "tip": "Think hips back, not bar down."
+  },
+  {
+   "id": 4,
+   "slug": "walking-lunge",
+   "name": "Walking Lunge",
+   "muscle": "Legs",
+   "equipment": "Dumbbell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "12 / leg",
+   "rest": "60s",
+   "instructions": [
+    "Hold dumbbells at your sides.",
+    "Step forward and lower the back knee towards the floor.",
+    "Push through the front heel to step into the next rep.",
+    "Keep your torso tall throughout."
+   ],
+   "tip": "Take long steps for more glute work."
+  },
+  {
+   "id": 5,
+   "slug": "bulgarian-split-squat",
+   "name": "Bulgarian Split Squat",
+   "muscle": "Legs",
+   "equipment": "Dumbbell",
+   "difficulty": "Advanced",
+   "sets": 3,
+   "reps": "8 / leg",
+   "rest": "90s",
+   "instructions": [
+    "Place the back foot on a bench behind you.",
+    "Lower straight down until the front thigh is parallel.",
+    "Keep the front knee stable over the foot.",
+    "Drive up through the front foot."
+   ],
+   "tip": "Lean slightly forward to bias the glutes."
+  },
+  {
+   "id": 6,
+   "slug": "leg-press",
+   "name": "Leg Press",
+   "muscle": "Legs",
+   "equipment": "Machine",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–15",
+   "rest": "90s",
+   "instructions": [
+    "Sit with your back flat against the pad.",
+    "Place feet shoulder-width on the platform.",
+    "Lower until knees reach about 90 degrees.",
+    "Press back up without locking the knees."
+   ],
+   "tip": "Control the lowering phase for 2–3 seconds."
+  },
+  {
+   "id": 7,
+   "slug": "conventional-deadlift",
+   "name": "Conventional Deadlift",
+   "muscle": "Back",
+   "equipment": "Barbell",
+   "difficulty": "Advanced",
+   "sets": 4,
+   "reps": "3–5",
+   "rest": "180s",
+   "instructions": [
+    "Stand with the bar over mid-foot.",
+    "Grip just outside your legs, shins touching the bar.",
+    "Brace and pull the slack out of the bar.",
+    "Push the floor away and lock out with hips and knees together."
+   ],
+   "tip": "Keep the bar in contact with your legs."
+  },
+  {
+   "id": 8,
+   "slug": "pull-up",
+   "name": "Pull-Up",
+   "muscle": "Back",
+   "equipment": "Bodyweight",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "6–10",
+   "rest": "90s",
+   "instructions": [
+    "Hang from the bar with an overhand grip.",
+    "Pull shoulder blades down and back.",
+    "Pull until your chin clears the bar.",
+    "Lower under control to a full hang."
+   ],
+   "tip": "Use a band for assistance if needed."
+  },
+  {
+   "id": 9,
+   "slug": "bent-over-barbell-row",
+   "name": "Bent-Over Barbell Row",
+   "muscle": "Back",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "8–10",
+   "rest": "90s",
+   "instructions": [
+    "Hinge forward with a flat back, bar hanging at arm length.",
+    "Pull the bar towards your lower ribs.",
+    "Squeeze shoulder blades together at the top.",
+    "Lower with control."
+   ],
+   "tip": "Avoid jerking the torso upwards."
+  },
+  {
+   "id": 10,
+   "slug": "lat-pulldown",
+   "name": "Lat Pulldown",
+   "muscle": "Back",
+   "equipment": "Cable",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": "75s",
+   "instructions": [
+    "Grip the bar slightly wider than shoulders.",
+    "Lean back slightly and pull to the upper chest.",
+    "Drive elbows down towards your hips.",
+    "Return slowly to full stretch."
+   ],
+   "tip": "Lead with the elbows, not the hands."
+  },
+  {
+   "id": 11,
+   "slug": "single-arm-dumbbell-row",
+   "name": "Single-Arm Dumbbell Row",
+   "muscle": "Back",
+   "equipment": "Dumbbell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10 / arm",
+   "rest": "60s",
+   "instructions": [
+    "Support one hand and knee on a bench.",
+    "Pull the dumbbell to your hip.",
+    "Pause and squeeze the lat.",
+    "Lower to a full stretch."
+   ],
+   "tip": "Keep hips square to the floor."
+  },
+  {
+   "id": 12,
+   "slug": "seated-cable-row",
+   "name": "Seated Cable Row",
+   "muscle": "Back",
+   "equipment": "Cable",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": "75s",
+   "instructions": [
+    "Sit tall with feet on the platform.",
+    "Pull the handle to your stomach.",
+    "Squeeze shoulder blades together.",
+    "Extend arms with control."
+   ],
+   "tip": "Do not rock the torso for momentum."
+  },
+  {
+   "id": 13,
+   "slug": "barbell-bench-press",
+   "name": "Barbell Bench Press",
+   "muscle": "Chest",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "5–8",
+   "rest": "120s",
+   "instructions": [
+    "Lie with eyes under the bar, feet planted.",
+    "Retract shoulder blades and grip just wider than shoulders.",
+    "Lower the bar to mid-chest.",
+    "Press up and slightly back to lockout."
+   ],
+   "tip": "Keep a slight arch and stable shoulders."
+  },
+  {
+   "id": 14,
+   "slug": "incline-dumbbell-press",
+   "name": "Incline Dumbbell Press",
+   "muscle": "Chest",
+   "equipment": "Dumbbell",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "8–12",
+   "rest": "90s",
+   "instructions": [
+    "Set a bench to 30 degrees.",
+    "Press dumbbells from chest to above shoulders.",
+    "Lower until elbows are just below the bench.",
+    "Press back up, keeping wrists stacked."
+   ],
+   "tip": "Targets the upper chest."
+  },
+  {
+   "id": 15,
+   "slug": "push-up",
+   "name": "Push-Up",
+   "muscle": "Chest",
+   "equipment": "Bodyweight",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–20",
+   "rest": "60s",
+   "instructions": [
+    "Start in a high plank, hands under shoulders.",
+    "Lower your chest towards the floor as one unit.",
+    "Keep elbows at about 45 degrees.",
+    "Push back to the start."
+   ],
+   "tip": "Elevate your hands to make it easier."
+  },
+  {
+   "id": 16,
+   "slug": "cable-fly",
+   "name": "Cable Fly",
+   "muscle": "Chest",
+   "equipment": "Cable",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "12–15",
+   "rest": "60s",
+   "instructions": [
+    "Set pulleys at shoulder height.",
+    "Step forward with a slight bend in the elbows.",
+    "Bring hands together in a hugging arc.",
+    "Return slowly to a stretch."
+   ],
+   "tip": "Keep the elbow angle fixed."
+  },
+  {
+   "id": 17,
+   "slug": "chest-dip",
+   "name": "Chest Dip",
+   "muscle": "Chest",
+   "equipment": "Bodyweight",
+   "difficulty": "Advanced",
+   "sets": 3,
+   "reps": "6–12",
+   "rest": "90s",
+   "instructions": [
+    "Support yourself on parallel bars.",
+    "Lean forward slightly.",
+    "Lower until shoulders are just below elbows.",
+    "Press back up to lockout."
+   ],
+   "tip": "Use assistance bands until you can do 6 clean reps."
+  },
+  {
+   "id": 18,
+   "slug": "overhead-press",
+   "name": "Overhead Press",
+   "muscle": "Shoulders",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "5–8",
+   "rest": "120s",
+   "instructions": [
+    "Hold the bar at collarbone height.",
+    "Brace glutes and core.",
+    "Press the bar overhead, moving your head through.",
+    "Lower under control."
+   ],
+   "tip": "Squeeze glutes to protect the lower back."
+  },
+  {
+   "id": 19,
+   "slug": "dumbbell-lateral-raise",
+   "name": "Dumbbell Lateral Raise",
+   "muscle": "Shoulders",
+   "equipment": "Dumbbell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "12–15",
+   "rest": "60s",
+   "instructions": [
+    "Stand with dumbbells at your sides.",
+    "Raise arms out to shoulder height.",
+    "Lead with the elbows, slight bend.",
+    "Lower slowly."
+   ],
+   "tip": "Use lighter weights and strict form."
+  },
+  {
+   "id": 20,
+   "slug": "face-pull",
+   "name": "Face Pull",
+   "muscle": "Shoulders",
+   "equipment": "Cable",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "15",
+   "rest": "60s",
+   "instructions": [
+    "Set a rope at upper-chest height.",
+    "Pull towards your face, elbows high.",
+    "Rotate hands back at the end.",
+    "Return with control."
+   ],
+   "tip": "Excellent for long-term shoulder health."
+  },
+  {
+   "id": 21,
+   "slug": "arnold-press",
+   "name": "Arnold Press",
+   "muscle": "Shoulders",
+   "equipment": "Dumbbell",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "8–12",
+   "rest": "75s",
+   "instructions": [
+    "Start with dumbbells at chin height, palms facing you.",
+    "Rotate palms forward as you press up.",
+    "Finish with arms overhead.",
+    "Reverse the motion on the way down."
+   ],
+   "tip": "Keep the movement smooth."
+  },
+  {
+   "id": 22,
+   "slug": "barbell-curl",
+   "name": "Barbell Curl",
+   "muscle": "Arms",
+   "equipment": "Barbell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "8–12",
+   "rest": "60s",
+   "instructions": [
+    "Stand holding a barbell with an underhand grip.",
+    "Curl the bar to shoulder height.",
+    "Keep elbows pinned to your sides.",
+    "Lower slowly."
+   ],
+   "tip": "No swinging — control is everything."
+  },
+  {
+   "id": 23,
+   "slug": "hammer-curl",
+   "name": "Hammer Curl",
+   "muscle": "Arms",
+   "equipment": "Dumbbell",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10–12",
+   "rest": "60s",
+   "instructions": [
+    "Hold dumbbells with palms facing each other.",
+    "Curl without rotating the wrists.",
+    "Squeeze at the top.",
+    "Lower with control."
+   ],
+   "tip": "Builds forearms and the brachialis."
+  },
+  {
+   "id": 24,
+   "slug": "triceps-rope-pushdown",
+   "name": "Triceps Rope Pushdown",
+   "muscle": "Arms",
+   "equipment": "Cable",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "12–15",
+   "rest": "60s",
+   "instructions": [
+    "Hold a rope attached to a high pulley.",
+    "Keep elbows by your sides.",
+    "Push down and spread the rope at the bottom.",
+    "Return until forearms are parallel to the floor."
+   ],
+   "tip": "Do not let your elbows drift forward."
+  },
+  {
+   "id": 25,
+   "slug": "close-grip-bench-press",
+   "name": "Close-Grip Bench Press",
+   "muscle": "Arms",
+   "equipment": "Barbell",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "6–10",
+   "rest": "90s",
+   "instructions": [
+    "Grip the bar shoulder-width apart.",
+    "Lower to the lower chest, elbows tucked.",
+    "Press to lockout.",
+    "Keep wrists straight."
+   ],
+   "tip": "A strong compound triceps builder."
+  },
+  {
+   "id": 26,
+   "slug": "plank",
+   "name": "Plank",
+   "muscle": "Core",
+   "equipment": "Bodyweight",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "30–60s",
+   "rest": "45s",
+   "instructions": [
+    "Support yourself on forearms and toes.",
+    "Make a straight line from head to heels.",
+    "Brace as if about to be punched.",
+    "Breathe steadily."
+   ],
+   "tip": "Quality beats duration."
+  },
+  {
+   "id": 27,
+   "slug": "hanging-knee-raise",
+   "name": "Hanging Knee Raise",
+   "muscle": "Core",
+   "equipment": "Bodyweight",
+   "difficulty": "Intermediate",
+   "sets": 3,
+   "reps": "10–15",
+   "rest": "60s",
+   "instructions": [
+    "Hang from a pull-up bar.",
+    "Curl knees towards your chest.",
+    "Tilt the pelvis up at the top.",
+    "Lower without swinging."
+   ],
+   "tip": "Progress to straight-leg raises."
+  },
+  {
+   "id": 28,
+   "slug": "pallof-press",
+   "name": "Pallof Press",
+   "muscle": "Core",
+   "equipment": "Cable",
+   "difficulty": "Beginner",
+   "sets": 3,
+   "reps": "10 / side",
+   "rest": "45s",
+   "instructions": [
+    "Stand side-on to a cable at chest height.",
+    "Hold the handle at your chest.",
+    "Press straight out and resist rotation.",
+    "Return to chest."
+   ],
+   "tip": "An anti-rotation core staple."
+  },
+  {
+   "id": 29,
+   "slug": "ab-wheel-rollout",
+   "name": "Ab Wheel Rollout",
+   "muscle": "Core",
+   "equipment": "Bodyweight",
+   "difficulty": "Advanced",
+   "sets": 3,
+   "reps": "8–12",
+   "rest": "60s",
+   "instructions": [
+    "Kneel holding the wheel under your shoulders.",
+    "Roll forward keeping a neutral spine.",
+    "Go only as far as you can control.",
+    "Pull back using your abs."
+   ],
+   "tip": "Do not let the lower back sag."
+  },
+  {
+   "id": 30,
+   "slug": "kettlebell-swing",
+   "name": "Kettlebell Swing",
+   "muscle": "Full Body",
+   "equipment": "Kettlebell",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "15",
+   "rest": "60s",
+   "instructions": [
+    "Hike the bell back between your legs.",
+    "Snap hips forward to float the bell to chest height.",
+    "Let it fall and hinge again.",
+    "Keep arms relaxed like ropes."
+   ],
+   "tip": "It is a hip hinge, not a squat."
+  },
+  {
+   "id": 31,
+   "slug": "burpee",
+   "name": "Burpee",
+   "muscle": "Full Body",
+   "equipment": "Bodyweight",
+   "difficulty": "Intermediate",
+   "sets": 4,
+   "reps": "12",
+   "rest": "45s",
+   "instructions": [
+    "Squat and place hands on the floor.",
+    "Jump feet back to a plank.",
+    "Return feet and jump up.",
+    "Land softly and repeat."
+   ],
+   "tip": "Keep a steady, sustainable rhythm."
+  },
+  {
+   "id": 32,
+   "slug": "dumbbell-thruster",
+   "name": "Dumbbell Thruster",
+   "muscle": "Full Body",
+   "equipment": "Dumbbell",
+   "difficulty": "Advanced",
+   "sets": 4,
+   "reps": "10",
+   "rest": "90s",
+   "instructions": [
+    "Hold dumbbells at shoulder height.",
+    "Squat to full depth.",
+    "Drive up and press the weights overhead in one motion.",
+    "Lower to shoulders and repeat."
+   ],
+   "tip": "Use leg drive to power the press."
+  },
+  {
+   "id": 33,
+   "slug": "farmer-carry",
+   "name": "Farmer Carry",
+   "muscle": "Full Body",
+   "equipment": "Dumbbell",
+   "difficulty": "Beginner",
+   "sets": 4,
+   "reps": "40 m",
+   "rest": "60s",
+   "instructions": [
+    "Pick up heavy dumbbells with a neutral grip.",
+    "Stand tall, shoulders back.",
+    "Walk with short controlled steps.",
+    "Set down safely by hinging."
+   ],
+   "tip": "Grip, core and posture in one exercise."
+  },
+  {
+   "id": 34,
+   "slug": "battle-rope-waves",
+   "name": "Battle Rope Waves",
+   "muscle": "Full Body",
+   "equipment": "Bodyweight",
+   "difficulty": "Intermediate",
+   "sets": 5,
+   "reps": "30s",
+   "rest": "30s",
+   "instructions": [
+    "Hold rope ends in an athletic stance.",
+    "Alternate arms to create waves.",
+    "Keep hips low and core braced.",
+    "Maintain a steady rhythm."
+   ],
+   "tip": "Use your whole body, not just your arms."
+  },
+  {
+   "id": 35,
+   "slug": "sled-push",
+   "name": "Sled Push",
+   "muscle": "Full Body",
+   "equipment": "Machine",
+   "difficulty": "Advanced",
+   "sets": 6,
+   "reps": "20 m",
+   "rest": "90s",
+   "instructions": [
+    "Grip the sled handles with arms extended.",
+    "Lean forward at about 45 degrees.",
+    "Drive with short, powerful steps.",
+    "Keep the core tight."
+   ],
+   "tip": "Brutal conditioning without impact."
+  },
+  {
+   "id": 36,
+   "slug": "kettlebell-clean-and-press",
+   "name": "Kettlebell Clean and Press",
+   "muscle": "Full Body",
+   "equipment": "Kettlebell",
+   "difficulty": "Advanced",
+   "sets": 4,
+   "reps": "6 / side",
+   "rest": "90s",
+   "instructions": [
+    "Swing the bell back and clean it to the rack position.",
+    "Brace and press overhead.",
+    "Lower to the rack, then back down.",
+    "Repeat on the same side."
+   ],
+   "tip": "Keep the bell close to your body during the clean."
+  }
+ ]
+}
